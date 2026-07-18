@@ -24,8 +24,8 @@ assets:
   - {seq: 2, filename: KR6v0325_002-B.yaml, hash: 'sha256:8a39d7e3a696b0d1f70bc98876df2c8ae84bf523f9ca52889dc6ed54a43ab7ee'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0325_000-B.markers.yaml, hash: 'sha256:c7e8a83f1d7b48f9378260d11245534d8fa76f3b9ac05477eb3525ed9e4ce1c9'}
-  - {seq: 1, role: markers, filename: assets/KR6v0325_001-B.markers.yaml, hash: 'sha256:52dd8058afcac373ac453a43b7d41962c269c879aa350003f770d6e783c07efe'}
-  - {seq: 2, role: markers, filename: assets/KR6v0325_002-B.markers.yaml, hash: 'sha256:fefc7b27563adf6d9c0f7344043115b629b7f44f2ddc57917a102e1c9542c504'}
+  - {seq: 1, role: markers, filename: assets/KR6v0325_001-B.markers.yaml, hash: 'sha256:ca9817f126bf962a54146cf7a813d70388e59ea1ea4e17daf95478130602a820'}
+  - {seq: 2, role: markers, filename: assets/KR6v0325_002-B.markers.yaml, hash: 'sha256:ade124bf87e0cc28c08760c0a5cc592f2ea001b625a1457096fd5e4762778d02'}
 table_of_contents:
 - ref:
     seq: 0
@@ -28747,4 +28747,4 @@ table_of_contents:
   label: 編後記
   type: mulu
   level: 1
-hash: sha256:4424245802c5d785aeb7fd82fdfb28ed3e6dbd4b7beb18834a8c8cbe73325135
+hash: sha256:0fd253494f07ba15b51b341ebbedcce7ea570766d6992255c54df0df14da17c6
