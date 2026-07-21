@@ -18,11 +18,11 @@ editions:
 - short: B
 assets:
   parts:
-  - {seq: 0, filename: KR6v0325_000.yaml, hash: 'sha256:b55493dff513c5c44789c7b0b585a64641f62e518f82d0486d1d3942a0da4c25'}
+  - {seq: 0, filename: KR6v0325_000.yaml, hash: 'sha256:31e4cc4ab2059f14f3b17985a52e7178c40a6ca2be988a8f0323fd8737a4da82'}
   - {seq: 1, filename: KR6v0325_001.yaml, hash: 'sha256:a03a07c5a4e04f92ec82d09782b9cdcc3b68c46cc81c0bcf9c46b64fdb4328ed'}
   - {seq: 2, filename: KR6v0325_002.yaml, hash: 'sha256:a87462b968e822d43b355bb0057eaf5aa39e62fbeaf7bd5b5be22f491cff2cef'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0325_000.markers.yaml, hash: 'sha256:907137cdb5896c3e5de93e5ba6788cd4a0fc700e81d57506eb5442f54baf53c1'}
+  - {seq: 0, role: markers, filename: assets/KR6v0325_000.markers.yaml, hash: 'sha256:900729840c5c2c1239e0e812bb5196cefae07dfc7e86d2a31c8586aea17d46c2'}
   - {seq: 1, role: markers, filename: assets/KR6v0325_001.markers.yaml, hash: 'sha256:de6f72a2817a0c1b50a0437fd0a5ed658d0601242a20f6f3e3b156a84b6ae4fa'}
   - {seq: 2, role: markers, filename: assets/KR6v0325_002.markers.yaml, hash: 'sha256:b9328522a227fb445de0111a32ee3ad2bf8071ed188700c01920f8787afd8da8'}
 table_of_contents:
@@ -30,7 +30,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0325_B_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -40,7 +40,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0325_B_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 白聖序
@@ -50,7 +50,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0325_B_000-mulu-3
     span:
-    - front
+    - body
     - 1034
     - 1034
   label: 曇鉢序
@@ -60,7 +60,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0325_B_000-mulu-4
     span:
-    - front
+    - body
     - 1857
     - 1857
   label: 戒本原文
@@ -70,7 +70,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0325_B_000-mulu-5
     span:
-    - front
+    - body
     - 13432
     - 13432
   label: 戒本註解上
@@ -28746,7 +28746,7 @@ table_of_contents:
   label: 編後記
   type: mulu
   level: 1
-hash: sha256:3009e04ba4a1e181916b8173522686f4a19b156b5d77ff3433aec7ed5f14588c
+hash: sha256:987cc57b6a2381015835ee23ed68265e63c6e562a515d691c48a00c3c8a55125
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

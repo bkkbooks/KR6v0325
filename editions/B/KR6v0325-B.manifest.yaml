@@ -19,11 +19,11 @@ metadata:
     short: B
 assets:
   parts:
-  - {seq: 0, filename: KR6v0325_000-B.yaml, hash: 'sha256:72628c7fd4008f00ab48387cfbc1f15b753109712b82bd037987fc8f676c4a0e'}
+  - {seq: 0, filename: KR6v0325_000-B.yaml, hash: 'sha256:7ae8590b06d52f2da82f8617e6ca9c74b83769e65a96dc04313369ac86b62dd6'}
   - {seq: 1, filename: KR6v0325_001-B.yaml, hash: 'sha256:038c2e38a14047608afd5e6758f21d61b7c57ce2e8b4f39c0a6f7ebc03707f28'}
   - {seq: 2, filename: KR6v0325_002-B.yaml, hash: 'sha256:8a39d7e3a696b0d1f70bc98876df2c8ae84bf523f9ca52889dc6ed54a43ab7ee'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0325_000-B.markers.yaml, hash: 'sha256:c7e8a83f1d7b48f9378260d11245534d8fa76f3b9ac05477eb3525ed9e4ce1c9'}
+  - {seq: 0, role: markers, filename: assets/KR6v0325_000-B.markers.yaml, hash: 'sha256:7ddb0dba4384b84b1e2b0dccb4ae8588db0dde78943ba9be7217d2f14ef00b8a'}
   - {seq: 1, role: markers, filename: assets/KR6v0325_001-B.markers.yaml, hash: 'sha256:ca9817f126bf962a54146cf7a813d70388e59ea1ea4e17daf95478130602a820'}
   - {seq: 2, role: markers, filename: assets/KR6v0325_002-B.markers.yaml, hash: 'sha256:ade124bf87e0cc28c08760c0a5cc592f2ea001b625a1457096fd5e4762778d02'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0325_B_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0325_B_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 白聖序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0325_B_000-mulu-3
     span:
-    - front
+    - body
     - 1034
     - 1034
   label: 曇鉢序
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0325_B_000-mulu-4
     span:
-    - front
+    - body
     - 1857
     - 1857
   label: 戒本原文
@@ -71,7 +71,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0325_B_000-mulu-5
     span:
-    - front
+    - body
     - 13432
     - 13432
   label: 戒本註解上
@@ -28747,4 +28747,4 @@ table_of_contents:
   label: 編後記
   type: mulu
   level: 1
-hash: sha256:0fd253494f07ba15b51b341ebbedcce7ea570766d6992255c54df0df14da17c6
+hash: sha256:3a4a868c9d9c5619da52937e0c70cd68be603838655d34b9ccfa2be90b1e7eea
